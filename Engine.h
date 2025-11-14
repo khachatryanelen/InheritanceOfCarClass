@@ -9,7 +9,7 @@ public:
     Engine(bool run);
     Engine& operator =(const Engine& other);
     ~Engine();
-    bool getTheState();
+    bool getTheState() const;
     void setRunning(bool run);
     void startRunning();
     void stopRunning();

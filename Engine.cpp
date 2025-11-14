@@ -14,7 +14,7 @@ Engine::~Engine(){}
 bool Engine::getTheState(){
     return running;
 }
-void Engine::setRunning(bool run){
+void Engine::setRunning(bool run) const{
     running=run;
 }
 void Engine::startRunning(){

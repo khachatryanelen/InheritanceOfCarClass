@@ -16,7 +16,7 @@
         return *this;
     }
     Car::~Car(){}
-    std::string Car::getModel(){
+    std::string Car::getModel() const{
         return m_model;
     }
     void Car::startCar() {

@@ -13,7 +13,7 @@ class Car{
     Car(const Car& other);
     Car& operator =(const Car& other);
     ~Car();
-    std::string getModel();
+    std::string getModel() const;
     void startCar();
     void stopCar();
 };
